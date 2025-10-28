@@ -1,0 +1,22 @@
+architecture:
+  - https://docs.getunleash.io/understanding-unleash/unleash-overview
+
+key features:
+  - environment
+  - feature flag
+  - context key
+
+pricing:
+  - https://www.getunleash.io/upgrade-unleash
+  - https://docs.getunleash.io/reference/resource-limits
+
+hosting option:
+  - https://docs.getunleash.io/understanding-unleash/hosting-options
+
+self-host:
+  - docker
+  - setting up own pwd https://docs.getunleash.io/using-unleash/deploy/getting-started
+
+api_token: user:c11035e6b064b77934322846954f3c5da9404af3579a083b158d04c7
+
+react_api_examples: https://docs.getunleash.io/feature-flag-tutorials/react/examples#useflag-example
